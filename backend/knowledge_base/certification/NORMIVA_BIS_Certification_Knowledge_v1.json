@@ -1,0 +1,344 @@
+{
+  "dataset_name": "NORMIVA BIS Certification Knowledge Base",
+  "version": "1.0",
+  "verified_on": "2026-09-10",
+  "scope": "Certification information derived only from the official BIS sources selected for NORMIVA Phase 9.",
+  "source_policy": "Only official BIS webpages are used as knowledge sources. Official BIS/Manakonline links explicitly referenced or provided by BIS are included for navigation.",
+  "safety_note": "NORMIVA should present this as source-backed guidance, not as an independent legal or certification decision. Product applicability, QCO status, fees and product-specific requirements should be verified against the current official BIS source.",
+  "sources": {
+    "BIS_PC_APPLY": {
+      "title": "Apply For License",
+      "url": "https://www.bis.gov.in/apply-for-a-license/?lang=en",
+      "last_updated_on_page": "2026-02-03"
+    },
+    "BIS_PC_PROCESS": {
+      "title": "Product Certification Process",
+      "url": "https://www.bis.gov.in/product-certification/product-certification-process/?lang=en",
+      "last_updated_on_page": "2026-02-25"
+    },
+    "BIS_PC_COMPULSORY": {
+      "title": "Products under Compulsory Certification",
+      "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/?lang=en",
+      "last_updated_on_page": "2026-04-15"
+    },
+    "BIS_PC_FAQ": {
+      "title": "Frequently Asked Questions - Product Certification",
+      "url": "https://www.bis.gov.in/product-certification/product-certification-faq/?lang=en",
+      "last_updated_on_page": "2026-02-03"
+    },
+    "BIS_SCHEME_II": {
+      "title": "Scheme-II Registration Scheme",
+      "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-ii-registration-scheme/?lang=en",
+      "last_updated_on_page": null
+    },
+    "BIS_SCHEME_IV": {
+      "title": "Scheme-IV Certificate of Conformity",
+      "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-4/?lang=en",
+      "last_updated_on_page": null
+    },
+    "BIS_SCHEME_X": {
+      "title": "Scheme-X Certification",
+      "url": "https://www.bis.gov.in/products-under-compulsory-certification-scheme-x/?lang=en",
+      "last_updated_on_page": null
+    },
+    "BIS_SCHEME_X_FAQ": {
+      "title": "Scheme-X Certification FAQ",
+      "url": "https://www.bis.gov.in/scheme-x-certification/faq-scheme-x-certification/?lang=en",
+      "last_updated_on_page": null
+    }
+  },
+  "official_links": {
+    "apply_manakonline": {
+      "label": "BIS Manakonline portal",
+      "url": "https://www.manakonline.in/",
+      "purpose": "Online product-certification applications and payments."
+    },
+    "know_standard_manakonline": {
+      "label": "Search Indian Standard against a product",
+      "url": "https://www.manakonline.in/MANAK/ApplicationLicenceRelatedrpt",
+      "purpose": "BIS FAQ-referenced Indian Standard search."
+    },
+    "bis_product_certification": {
+      "label": "BIS Product Certification",
+      "url": "https://www.bis.gov.in/product-certification/?lang=en",
+      "purpose": "Official BIS Product Certification hub."
+    },
+    "bis_compulsory_certification": {
+      "label": "BIS Products under Compulsory Certification",
+      "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/?lang=en",
+      "purpose": "Compulsory-certification and scheme information."
+    },
+    "bis_product_process": {
+      "label": "BIS Product Certification Process",
+      "url": "https://www.bis.gov.in/product-certification/product-certification-process/?lang=en",
+      "purpose": "Certification process and scheme guidelines."
+    },
+    "bis_product_specific": {
+      "label": "BIS Product Specific Information / Product Manuals",
+      "url": "https://www.bis.gov.in/product-certification/product-specific-information-2/?lang=en",
+      "purpose": "Product manuals, SIT and grouping guidance."
+    },
+    "bis_scheme_ii": {
+      "label": "BIS Scheme-II Registration Scheme",
+      "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-ii-registration-scheme/?lang=en",
+      "purpose": "Scheme-II product/registration information."
+    },
+    "bis_scheme_iv": {
+      "label": "BIS Scheme-IV Certificate of Conformity",
+      "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-4/?lang=en",
+      "purpose": "Scheme-IV product/QCO information."
+    },
+    "bis_scheme_x": {
+      "label": "BIS Scheme-X Certification",
+      "url": "https://www.bis.gov.in/products-under-compulsory-certification-scheme-x/?lang=en",
+      "purpose": "Scheme-X product/requirement information."
+    },
+    "bis_scheme_x_faq": {
+      "label": "BIS Scheme-X FAQ",
+      "url": "https://www.bis.gov.in/scheme-x-certification/faq-scheme-x-certification/?lang=en",
+      "purpose": "Scheme-X application and Technical File guidance."
+    }
+  },
+  "records": [
+    {
+      "id": "cert_001",
+      "category": "certification_basics",
+      "question": "Is BIS product certification voluntary or compulsory?",
+      "answer": "BIS states that its certification scheme is basically voluntary. However, the Central Government can make compliance with Indian Standards compulsory for specified products through Quality Control Orders (QCOs), with mandatory use of the Standard Mark under a BIS Licence or Certificate of Conformity (CoC), as applicable.",
+      "source_id": "BIS_PC_COMPULSORY",
+      "official_link_id": "bis_compulsory_certification"
+    },
+    {
+      "id": "cert_002",
+      "category": "compulsory_certification",
+      "question": "When is BIS certification compulsory for a product?",
+      "answer": "Products are brought under compulsory certification by the Central Government under the BIS Act, 2016 or other Acts. BIS directs users to its official Products under Compulsory Certification information to determine whether a product is covered.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_compulsory_certification"
+    },
+    {
+      "id": "cert_003",
+      "category": "certification_process",
+      "question": "What is the first step to apply for a BIS product certification licence?",
+      "answer": "The application process starts with identification of the Indian Standard applicable to the product for which the licence is desired.",
+      "source_id": "BIS_PC_APPLY",
+      "official_link_id": "know_standard_manakonline"
+    },
+    {
+      "id": "cert_004",
+      "category": "standard_identification",
+      "question": "What if I do not know the Indian Standard number for my product?",
+      "answer": "BIS states that a manufacturer can search for the Indian Standard against the product through the BIS-referenced search facility. If the relevant Indian Standard cannot be found, BIS advises sending a query to the concerned technical department.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "know_standard_manakonline"
+    },
+    {
+      "id": "cert_005",
+      "category": "manufacturer_requirements",
+      "question": "What must a manufacturer have before applying for a BIS licence?",
+      "answer": "BIS states that the manufacturer must have requisite manufacturing infrastructure, appropriate process controls, quality control and testing capabilities for the product according to the relevant Indian Standard. The product must conform to all requirements laid down in the applicable Indian Standard.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_006",
+      "category": "assessment",
+      "question": "How does BIS grant a product certification licence?",
+      "answer": "BIS grants the licence based on successful assessment of manufacturing infrastructure, process controls, quality control and testing capabilities through a visit to the manufacturing premises. Product conformity to the relevant standard(s) is established through third-party laboratory testing, testing in the manufacturing premises, or a combination of both.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_007",
+      "category": "scheme_i",
+      "question": "What are the application options under Scheme-I?",
+      "answer": "BIS states that two options are available for obtaining a BIS product certification licence under Scheme-I. The detailed guidelines are provided on the BIS Product Certification Process page.",
+      "source_id": "BIS_PC_PROCESS",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_008",
+      "category": "application",
+      "question": "How do I submit a BIS product certification application?",
+      "answer": "BIS accepts product certification applications in online mode only, including payments. Applicants are directed to the BIS Manakonline portal and advised to review the relevant applicant/user guidance before registration.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "apply_manakonline"
+    },
+    {
+      "id": "cert_009",
+      "category": "technical_guidance",
+      "question": "Where can I find product-specific technical guidance?",
+      "answer": "BIS provides product-specific technical manuals. BIS states that product manuals include sampling guidelines, lists of test equipment, Scheme of Inspection and Testing (SIT), description of scope and other product-specific information.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_specific"
+    },
+    {
+      "id": "cert_010",
+      "category": "application_structure",
+      "question": "Can one application cover different products and Indian Standards at the same factory?",
+      "answer": "No. BIS FAQ states that a separate application is required for each product and Indian Standard, even when they are manufactured at the same factory location.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "apply_manakonline"
+    },
+    {
+      "id": "cert_011",
+      "category": "application_structure",
+      "question": "Can one application cover the same product manufactured at different factory locations?",
+      "answer": "No. BIS FAQ states that a separate application is required for each factory location, even when the product and Indian Standard are the same.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "apply_manakonline"
+    },
+    {
+      "id": "cert_012",
+      "category": "testing",
+      "question": "Which laboratory test reports are acceptable for BIS licence grant under option-2?",
+      "answer": "BIS FAQ states that test reports issued by BIS or a BIS-recognized or BIS-empanelled laboratory for the product are acceptable for grant of a licence under option-2.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_013",
+      "category": "testing",
+      "question": "How old can a test report generally be for option-2?",
+      "answer": "BIS FAQ states that product test reports shall not generally be more than 90 days old for grant of a licence under option-2, subject to the applicable BIS guidelines.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_014",
+      "category": "fees",
+      "question": "What fees does the BIS FAQ list for a certification licence?",
+      "answer": "The BIS FAQ lists an application fee of Rs. 1000, an inspection fee of Rs. 7,000 per man day before the preliminary inspection visit, and after the decision to grant the licence, an annual licence fee of Rs. 1000 plus the minimum marking fee specified for the product. Current fees should be rechecked on BIS before reliance.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_certification"
+    },
+    {
+      "id": "cert_015",
+      "category": "timeline",
+      "question": "What timeline does the BIS FAQ give for granting a product certification licence?",
+      "answer": "The BIS FAQ states that the average time is generally one month under option-2 and four months under option-1 from receipt and recording of a complete application. It also states that the time may vary due to queries, inspections, sample deposition and fee dues.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_016",
+      "category": "licence_scope",
+      "question": "Can a BIS licence be used for every variety of a product manufactured in the factory?",
+      "answer": "No. BIS states that one licence is granted for one product/one Indian Standard, although it may cover more than one variety, grade or size specified or covered in the standard. The permitted products and varieties are defined in the scope of the licence.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_017",
+      "category": "licence_scope",
+      "question": "Can the scope of a BIS product licence be changed?",
+      "answer": "BIS states that the scope of an existing product licence can be changed, including inclusion or deletion of varieties, with reference to the standard against which the licence was granted and according to applicable guidelines.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_018",
+      "category": "licence_status",
+      "question": "When can a BIS licence be suspended or cancelled?",
+      "answer": "The BIS FAQ states that a licence can be suspended under the applicable provisions of Scheme-I and the BIS (Conformity Assessment) Regulations, 2018, and can be cancelled under the applicable cancellation provisions of the Regulations.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_019",
+      "category": "scheme_ii",
+      "question": "What is Scheme-II?",
+      "answer": "BIS identifies Scheme-II as the Registration Scheme. The official Scheme-II page contains product, Indian Standard, product-category and notification information, including electronics and IT goods covered under compulsory registration.",
+      "source_id": "BIS_SCHEME_II",
+      "official_link_id": "bis_scheme_ii"
+    },
+    {
+      "id": "cert_020",
+      "category": "scheme_iv",
+      "question": "What is Scheme-IV?",
+      "answer": "BIS identifies Scheme-IV as the scheme for grant of a Certificate of Conformity. The official page provides product-specific information, essential requirements and linked Quality Control Orders for covered products.",
+      "source_id": "BIS_SCHEME_IV",
+      "official_link_id": "bis_scheme_iv"
+    },
+    {
+      "id": "cert_021",
+      "category": "scheme_x",
+      "question": "What is Scheme-X?",
+      "answer": "BIS identifies Scheme-X as a certification scheme and provides product-specific information, including notified products and applicable requirements.",
+      "source_id": "BIS_SCHEME_X",
+      "official_link_id": "bis_scheme_x"
+    },
+    {
+      "id": "cert_022",
+      "category": "scheme_x",
+      "question": "What are the basic manufacturer requirements under Scheme-X?",
+      "answer": "BIS states that a manufacturer applying for a Scheme-X Certification Marks Licence must have requisite manufacturing infrastructure, appropriate in-process controls and quality control, and testing capabilities according to the relevant Indian Standard. The product must conform to all requirements in the applicable Indian Standards.",
+      "source_id": "BIS_SCHEME_X_FAQ",
+      "official_link_id": "bis_scheme_x_faq"
+    },
+    {
+      "id": "cert_023",
+      "category": "scheme_x",
+      "question": "What is a Technical File under Scheme-X?",
+      "answer": "BIS states that a Technical File comprises documentation covering the design, manufacture and operation of products to the extent applicable and necessary for demonstrating conformity. The Technical File is to be submitted with the application; product-specific requirements are indicated in the relevant Product Manual.",
+      "source_id": "BIS_SCHEME_X_FAQ",
+      "official_link_id": "bis_scheme_x_faq"
+    },
+    {
+      "id": "cert_024",
+      "category": "scheme_x",
+      "question": "Can a Scheme-X application be submitted without a Technical File?",
+      "answer": "No. BIS states that an application for grant of licence under Scheme-X shall not be submitted without a Technical File, and an application received without a complete Technical File may be processed for rejection.",
+      "source_id": "BIS_SCHEME_X_FAQ",
+      "official_link_id": "bis_scheme_x_faq"
+    },
+    {
+      "id": "cert_025",
+      "category": "scheme_x_testing",
+      "question": "Where can products under Scheme-X be tested for establishing compliance?",
+      "answer": "The Scheme-X FAQ directs users to the BIS Laboratory Information Management System (LIMS) portal for the list of recognized laboratories for relevant notified products.",
+      "source_id": "BIS_SCHEME_X_FAQ",
+      "official_link_id": "bis_scheme_x_faq"
+    },
+    {
+      "id": "cert_026",
+      "category": "scheme_x_standard_identification",
+      "question": "How can a manufacturer find the applicable Indian Standard for Scheme-X certification?",
+      "answer": "The Scheme-X FAQ directs manufacturers to the BIS Indian Standards search facility. If the relevant Indian Standard cannot be found, BIS directs the user to contact the concerned technical department.",
+      "source_id": "BIS_SCHEME_X_FAQ",
+      "official_link_id": "know_standard_manakonline"
+    },
+    {
+      "id": "cert_027",
+      "category": "scheme_x_application",
+      "question": "Where can a manufacturer find Scheme-X application guidance?",
+      "answer": "BIS states that the procedure for obtaining Scheme-X certification for notified products is provided in the relevant Guidelines for Grant of Licence and guidance on steps to be followed on Manakonline for new applicants. Product-specific guidelines may also apply.",
+      "source_id": "BIS_SCHEME_X_FAQ",
+      "official_link_id": "bis_scheme_x"
+    },
+    {
+      "id": "cert_028",
+      "category": "source_navigation",
+      "question": "Where can I find current product manuals and Scheme of Inspection and Testing information?",
+      "answer": "BIS provides Product Manuals, including Scheme of Inspection and Testing and grouping guidelines, through its Product Specific Information section.",
+      "source_id": "BIS_PC_FAQ",
+      "official_link_id": "bis_product_specific"
+    },
+    {
+      "id": "cert_029",
+      "category": "source_navigation",
+      "question": "Where can I find the official BIS certification process guidelines?",
+      "answer": "The official BIS Product Certification Process page provides Scheme-I conformity assessment information, guidelines for grant of licence, additional Scheme-I guidelines, non-conformity guidance, renewal, retesting, factory surveillance, market surveillance and other related documents. It also provides Scheme-IV Certificate of Conformity guidelines.",
+      "source_id": "BIS_PC_PROCESS",
+      "official_link_id": "bis_product_process"
+    },
+    {
+      "id": "cert_030",
+      "category": "source_navigation",
+      "question": "Where can I find the official list of products under compulsory certification?",
+      "answer": "BIS provides the official Products under Compulsory Certification page, which links to Scheme-I, Scheme-II, Scheme-IV and Scheme-X information and related Quality Control Order information.",
+      "source_id": "BIS_PC_COMPULSORY",
+      "official_link_id": "bis_compulsory_certification"
+    }
+  ]
+}

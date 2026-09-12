@@ -1,0 +1,122 @@
+[
+    {
+        "text": "IS 98765: Quality Standards for Steel Pipes",
+        "metadata": {
+            "document_name": "mock_is_98765.pdf",
+            "is_number": "IS 98765",
+            "page_number": 1,
+            "section_clause": "General",
+            "source_url": "local://mock_is_98765.pdf",
+            "document_category": "Standard",
+            "chunk_index": 0
+        }
+    },
+    {
+        "text": "Clause 1: Dimensions\nAll steel pipes must adhere to strict dimensional tolerances. The outer diameter shall not deviate by\nmore than 1%.",
+        "metadata": {
+            "document_name": "mock_is_98765.pdf",
+            "is_number": "IS 98765",
+            "page_number": 1,
+            "section_clause": "Clause 1",
+            "source_url": "local://mock_is_98765.pdf",
+            "document_category": "Standard",
+            "chunk_index": 1
+        }
+    },
+    {
+        "text": "Clause 2: Material Composition\nThe carbon content of the steel must not exceed 0.25% by mass. High carbon levels can lead to\nbrittleness under extreme pressure.",
+        "metadata": {
+            "document_name": "mock_is_98765.pdf",
+            "is_number": "IS 98765",
+            "page_number": 1,
+            "section_clause": "Clause 2",
+            "source_url": "local://mock_is_98765.pdf",
+            "document_category": "Standard",
+            "chunk_index": 2
+        }
+    },
+    {
+        "text": "Clause 3: Pressure Testing",
+        "metadata": {
+            "document_name": "mock_is_98765.pdf",
+            "is_number": "IS 98765",
+            "page_number": 1,
+            "section_clause": "Clause 3",
+            "source_url": "local://mock_is_98765.pdf",
+            "document_category": "Standard",
+            "chunk_index": 3
+        }
+    },
+    {
+        "text": "Each pipe shall be subjected to a hydrostatic pressure test. It must withstand a minimum of 50 bar for\n10 minutes without leakage.",
+        "metadata": {
+            "document_name": "mock_is_98765.pdf",
+            "is_number": "IS 98765",
+            "page_number": 2,
+            "section_clause": "General",
+            "source_url": "local://mock_is_98765.pdf",
+            "document_category": "Standard",
+            "chunk_index": 0
+        }
+    },
+    {
+        "text": "IS 12345: General Safety Guidelines",
+        "metadata": {
+            "document_name": "mock_is_12345.pdf",
+            "is_number": "IS 12345",
+            "page_number": 1,
+            "section_clause": "General",
+            "source_url": "local://mock_is_12345.pdf",
+            "document_category": "Standard",
+            "chunk_index": 0
+        }
+    },
+    {
+        "text": "Clause 1: Scope\nThis standard prescribes the general safety guidelines for all electronic devices manufactured in India.\nIt covers electrical, mechanical, and fire safety requirements to ensure consumer protection.",
+        "metadata": {
+            "document_name": "mock_is_12345.pdf",
+            "is_number": "IS 12345",
+            "page_number": 1,
+            "section_clause": "Clause 1",
+            "source_url": "local://mock_is_12345.pdf",
+            "document_category": "Standard",
+            "chunk_index": 1
+        }
+    },
+    {
+        "text": "Clause 2: Definitions\nFor the purpose of this standard, the following definitions shall apply. 'Device' refers to any equipment\nrequiring a power source. 'Hazard' means a potential source of harm.",
+        "metadata": {
+            "document_name": "mock_is_12345.pdf",
+            "is_number": "IS 12345",
+            "page_number": 1,
+            "section_clause": "Clause 2",
+            "source_url": "local://mock_is_12345.pdf",
+            "document_category": "Standard",
+            "chunk_index": 2
+        }
+    },
+    {
+        "text": "Clause 3: General Requirements",
+        "metadata": {
+            "document_name": "mock_is_12345.pdf",
+            "is_number": "IS 12345",
+            "page_number": 1,
+            "section_clause": "Clause 3",
+            "source_url": "local://mock_is_12345.pdf",
+            "document_category": "Standard",
+            "chunk_index": 3
+        }
+    },
+    {
+        "text": "All devices shall be constructed in such a way that they do not present any danger of electric shock.\nThe enclosure must be robust and pass the drop test as specified in Annex A.",
+        "metadata": {
+            "document_name": "mock_is_12345.pdf",
+            "is_number": "IS 12345",
+            "page_number": 2,
+            "section_clause": "General",
+            "source_url": "local://mock_is_12345.pdf",
+            "document_category": "Standard",
+            "chunk_index": 0
+        }
+    }
+]
